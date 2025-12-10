@@ -1,0 +1,704 @@
+// app/page.tsx
+import React from "react";
+
+export default function HomePage() {
+  const year = new Date().getFullYear();
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    // TODO: wire this up to your form backend (e.g. API route, HubSpot, Airtable, etc.)
+    alert("Thanks! We'll be in touch.");
+  };
+
+  return (
+    <div className="bg-slate-50 text-slate-900" id="top">
+      {/* Navigation */}
+      <header className="sticky top-0 z-30 bg-white/90 backdrop-blur border-b border-slate-200">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
+          <a href="#top" className="flex items-center gap-2">
+            <div className="w-8 h-8 rounded-lg bg-emerald-500 flex items-center justify-center text-white font-bold">
+              R
+            </div>
+            <div className="leading-tight">
+              <p className="text-sm font-semibold tracking-tight">READ USA</p>
+              <p className="text-[11px] text-slate-500 -mt-1">
+                Where Literacy Meets Opportunity
+              </p>
+            </div>
+          </a>
+          <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
+            <a href="#model" className="text-slate-700 hover:text-emerald-600">
+              Tutoring Model
+            </a>
+            <a
+              href="#bookfairs"
+              className="text-slate-700 hover:text-emerald-600"
+            >
+              Book Fairs
+            </a>
+            <a href="#impact" className="text-slate-700 hover:text-emerald-600">
+              Impact
+            </a>
+            <a
+              href="#how-it-works"
+              className="text-slate-700 hover:text-emerald-600"
+            >
+              How It Works
+            </a>
+            <a
+              href="#partners"
+              className="text-slate-700 hover:text-emerald-600"
+            >
+              For Partners
+            </a>
+          </nav>
+          <div className="flex items-center gap-3">
+            <a
+              href="#contact"
+              className="hidden sm:inline-block text-sm font-medium text-slate-700 hover:text-emerald-600"
+            >
+              Log In
+            </a>
+            <a
+              href="#contact"
+              className="inline-flex items-center justify-center rounded-full bg-emerald-500 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-emerald-600"
+            >
+              Bring READ USA to Your Community
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <main className="pb-16">
+        {/* Hero */}
+        <section className="bg-gradient-to-b from-emerald-50 to-slate-50 border-b border-emerald-100">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 lg:py-20 grid lg:grid-cols-2 gap-10 items-center">
+            <div>
+              <span className="inline-flex items-center rounded-full bg-white border border-emerald-100 px-3 py-1 text-[11px] font-semibold text-emerald-700 mb-4 shadow-sm">
+                Two generations. One solution.
+              </span>
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 mb-4">
+                Solving childhood illiteracy
+                <br className="hidden sm:block" />
+                while building teen career pathways.
+              </h1>
+              <p className="text-base sm:text-lg text-slate-700 mb-6 max-w-xl">
+                READ USA is a dual-impact literacy and workforce development
+                model that pairs struggling elementary readers with trained,
+                paid teen tutors and surrounds communities with free, joyful
+                book fairs.
+              </p>
+              <div className="flex flex-wrap gap-3 mb-6">
+                <a
+                  href="#partners"
+                  className="inline-flex items-center justify-center rounded-full bg-emerald-500 px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-emerald-600"
+                >
+                  Explore district &amp; city partnerships
+                </a>
+                <a
+                  href="#impact"
+                  className="inline-flex items-center justify-center rounded-full border border-slate-300 px-5 py-2.5 text-sm font-semibold text-slate-800 hover:bg-white"
+                >
+                  View impact highlights
+                </a>
+              </div>
+              <dl className="grid grid-cols-3 gap-4 max-w-md text-sm">
+                <div className="bg-white/80 border border-slate-200 rounded-2xl px-3 py-3">
+                  <dt className="text-[11px] font-semibold text-slate-500 uppercase tracking-wide">
+                    Students served / year
+                  </dt>
+                  <dd className="text-xl font-bold text-slate-900">20,000+</dd>
+                </div>
+                <div className="bg-white/80 border border-slate-200 rounded-2xl px-3 py-3">
+                  <dt className="text-[11px] font-semibold text-slate-500 uppercase tracking-wide">
+                    Teen tutors employed
+                  </dt>
+                  <dd className="text-xl font-bold text-slate-900">
+                    Hundreds
+                  </dd>
+                </div>
+                <div className="bg-white/80 border border-slate-200 rounded-2xl px-3 py-3">
+                  <dt className="text-[11px] font-semibold text-slate-500 uppercase tracking-wide">
+                    Free books distributed
+                  </dt>
+                  <dd className="text-xl font-bold text-slate-900">
+                    Tens of thousands
+                  </dd>
+                </div>
+              </dl>
+            </div>
+            <div className="relative">
+              <div className="absolute -inset-4 bg-emerald-200/30 rounded-3xl blur-2xl" />
+              <div className="relative bg-white rounded-3xl shadow-xl border border-slate-100 p-5 flex flex-col gap-4">
+                <div className="flex justify-between items-center mb-2">
+                  <p className="text-xs font-semibold text-emerald-700 uppercase tracking-wide">
+                    The READ USA ecosystem
+                  </p>
+                </div>
+                <div className="grid gap-4">
+                  <div className="flex gap-3 items-start">
+                    <div className="mt-1 w-7 h-7 rounded-xl bg-emerald-500 flex items-center justify-center text-white text-xs font-bold">
+                      1
+                    </div>
+                    <div>
+                      <p className="text-sm font-semibold text-slate-900">
+                        Book Fairs ignite joy
+                      </p>
+                      <p className="text-xs text-slate-600">
+                        Every child chooses free, brand-new books to build a
+                        home library and motivation to read.
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex gap-3 items-start">
+                    <div className="mt-1 w-7 h-7 rounded-xl bg-emerald-500 flex items-center justify-center text-white text-xs font-bold">
+                      2
+                    </div>
+                    <div>
+                      <p className="text-sm font-semibold text-slate-900">
+                        Tutoring accelerates growth
+                      </p>
+                      <p className="text-xs text-slate-600">
+                        Struggling readers receive high-dosage, 1:1 tutoring
+                        from trained, paid teen tutors during the school day.
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex gap-3 items-start">
+                    <div className="mt-1 w-7 h-7 rounded-xl bg-emerald-500 flex items-center justify-center text-white text-xs font-bold">
+                      3
+                    </div>
+                    <div>
+                      <p className="text-sm font-semibold text-slate-900">
+                        Teens build careers
+                      </p>
+                      <p className="text-xs text-slate-600">
+                        Tutors earn a paycheck, gain workforce skills, and
+                        access pathways to higher education and careers.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div className="mt-2 rounded-2xl bg-slate-50 border border-dashed border-slate-200 px-3 py-3 text-xs text-slate-600">
+                  <span className="font-semibold text-slate-800">
+                    For districts &amp; cities:
+                  </span>{" "}
+                  Adopt the full model or start with book fairs as a
+                  community-wide literacy activation.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Tutoring Model */}
+        <section
+          id="model"
+          className="max-w-6xl mx-auto px-4 sm:px-6 py-12 lg:py-20"
+        >
+          <div className="grid lg:grid-cols-[1.3fr,1fr] gap-10 items-start">
+            <div>
+              <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 mb-3">
+                National Flagship: READ USA Literacy Tutoring Model
+              </h2>
+              <p className="text-slate-700 mb-5 text-sm sm:text-base">
+                Our high-dosage, near-peer tutoring model pairs struggling
+                elementary readers with trained, paid teen tutors from their own
+                communities. The result: literacy gains for children and
+                life-changing workforce experience for teens.
+              </p>
+              <div className="grid sm:grid-cols-2 gap-5 mb-6">
+                <div className="bg-white rounded-2xl border border-slate-200 p-4">
+                  <h3 className="text-sm font-semibold text-slate-900 mb-2">
+                    Elementary Literacy Tutoring
+                  </h3>
+                  <ul className="text-xs text-slate-700 space-y-1.5 list-disc list-inside">
+                    <li>1:1 tutoring three times per week</li>
+                    <li>Delivered during the school day</li>
+                    <li>Focus on students 1–3 grade levels behind</li>
+                    <li>
+                      Evidence-aligned curriculum driven by book choice
+                    </li>
+                  </ul>
+                </div>
+                <div className="bg-white rounded-2xl border border-slate-200 p-4">
+                  <h3 className="text-sm font-semibold text-slate-900 mb-2">
+                    Teen Workforce Pathway
+                  </h3>
+                  <ul className="text-xs text-slate-700 space-y-1.5 list-disc list-inside">
+                    <li>Paid roles for local high school students</li>
+                    <li>Training in literacy, SEL, leadership, and professionalism</li>
+                    <li>Digital and financial literacy micro-credentials</li>
+                    <li>Pathways to college, trades, and careers</li>
+                  </ul>
+                </div>
+              </div>
+              <div className="bg-emerald-50 border border-emerald-100 rounded-2xl p-4 mb-4">
+                <h3 className="text-sm font-semibold text-emerald-900 mb-1">
+                  Turnkey for districts &amp; schools
+                </h3>
+                <p className="text-xs text-emerald-900/90 mb-2">
+                  READ USA delivers a complete package: tutor recruitment and
+                  screening, training, school-site coordination, ongoing
+                  coaching, and data reporting.
+                </p>
+                <div className="grid sm:grid-cols-3 gap-3 text-[11px] text-emerald-900/90">
+                  <div className="flex items-start gap-2">
+                    <span className="mt-0.5">✔</span>
+                    <span>Implementation playbooks and training modules</span>
+                  </div>
+                  <div className="flex items-start gap-2">
+                    <span className="mt-0.5">✔</span>
+                    <span>Fidelity tools and instructional walk-throughs</span>
+                  </div>
+                  <div className="flex items-start gap-2">
+                    <span className="mt-0.5">✔</span>
+                    <span>Evaluation-ready data for districts and funders</span>
+                  </div>
+                </div>
+              </div>
+              <a
+                href="#contact"
+                className="inline-flex items-center justify-center rounded-full bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-slate-800"
+              >
+                Schedule a tutoring model briefing
+              </a>
+            </div>
+            <aside className="bg-white rounded-3xl border border-slate-200 shadow-sm p-5 text-xs text-slate-700 space-y-3">
+              <h3 className="text-sm font-semibold text-slate-900 mb-1">
+                Why districts choose this model
+              </h3>
+              <ul className="space-y-1.5 list-disc list-inside">
+                <li>Addresses both literacy gaps and youth employment at once</li>
+                <li>Supports teacher capacity rather than adding to their plates</li>
+                <li>Designed to integrate with existing literacy initiatives</li>
+                <li>Backed by external evaluation and research partnerships</li>
+              </ul>
+              <div className="border-t border-slate-200 pt-3">
+                <p className="font-semibold text-slate-900 mb-1">Ideal for:</p>
+                <p>
+                  Large urban districts, mid-sized districts, and statewide
+                  literacy and workforce initiatives seeking a scalable,
+                  equity-centered intervention.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        {/* Book Fairs */}
+        <section
+          id="bookfairs"
+          className="bg-white border-y border-slate-200/60"
+        >
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 lg:py-20 grid lg:grid-cols-[1.1fr,1.1fr] gap-10 items-center">
+            <div>
+              <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 mb-3">
+                Community Offering: READ USA Book Fairs
+              </h2>
+              <p className="text-sm sm:text-base text-slate-700 mb-4">
+                READ USA Book Fairs bring the joy of reading to life. Every
+                child selects free, brand-new books to take home, building
+                personal libraries and a culture of reading.
+              </p>
+              <ul className="space-y-2.5 text-xs sm:text-sm text-slate-700 mb-5 list-disc list-inside">
+                <li>Turnkey book fair planning, setup, and logistics</li>
+                <li>Each student chooses multiple free books</li>
+                <li>Themed literacy stations and read-aloud experiences</li>
+                <li>Volunteer opportunities for companies, colleges, and civic groups</li>
+                <li>Impact reports on books distributed and participation</li>
+              </ul>
+              <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-xs sm:text-sm text-slate-700 mb-4">
+                <p className="font-semibold text-slate-900 mb-1">
+                  A powerful entry point for new partners
+                </p>
+                <p>
+                  Districts, cities, and funders often begin with book fairs as
+                  a high-visibility, low-barrier activation that can grow into
+                  the full tutoring and workforce model.
+                </p>
+              </div>
+              <a
+                href="#contact"
+                className="inline-flex items-center justify-center rounded-full border border-emerald-500 px-5 py-2.5 text-sm font-semibold text-emerald-700 hover:bg-emerald-50"
+              >
+                Sponsor or host a book fair
+              </a>
+            </div>
+            <div className="relative">
+              <div className="absolute -inset-3 bg-emerald-100/60 rounded-3xl blur-xl" />
+              <div className="relative grid gap-3">
+                <div className="bg-white rounded-2xl border border-slate-200 shadow-sm p-4">
+                  <p className="text-[11px] font-semibold text-emerald-700 uppercase tracking-wide mb-1">
+                    What it feels like
+                  </p>
+                  <p className="text-xs text-slate-700">
+                    Hallways and gyms transform into joyful literacy spaces:
+                    tables stacked with books, students browsing and comparing
+                    choices, families snapping photos, and volunteers helping
+                    children find stories that speak to them.
+                  </p>
+                </div>
+                <div className="grid sm:grid-cols-3 gap-3 text-center text-xs">
+                  <div className="bg-white rounded-2xl border border-slate-200 p-3">
+                    <p className="text-[11px] text-slate-500 uppercase mb-1">
+                      Every child
+                    </p>
+                    <p className="text-lg font-bold text-slate-900">Free books</p>
+                  </div>
+                  <div className="bg-white rounded-2xl border border-slate-200 p-3">
+                    <p className="text-[11px] text-slate-500 uppercase mb-1">
+                      Every fair
+                    </p>
+                    <p className="text-lg font-bold text-slate-900">
+                      Community-led
+                    </p>
+                  </div>
+                  <div className="bg-white rounded-2xl border border-slate-200 p-3">
+                    <p className="text-[11px] text-slate-500 uppercase mb-1">
+                      Every partner
+                    </p>
+                    <p className="text-lg font-bold text-slate-900">
+                      Visible impact
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Impact */}
+        <section
+          id="impact"
+          className="max-w-6xl mx-auto px-4 sm:px-6 py-12 lg:py-20"
+        >
+          <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-8">
+            <div className="max-w-xl">
+              <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 mb-2">
+                Impact you can see and measure
+              </h2>
+              <p className="text-sm sm:text-base text-slate-700">
+                READ USA is built with data and stories at the center: literacy
+                growth for students, skill and wage growth for teen tutors, and
+                stronger connections across schools and communities.
+              </p>
+            </div>
+            <div className="text-xs sm:text-sm text-slate-600 max-w-sm">
+              <p>
+                Through independent evaluations and district data, partners can
+                track outcomes, equity gains, and return on investment for both
+                literacy and workforce development.
+              </p>
+            </div>
+          </div>
+          <div className="grid md:grid-cols-3 gap-5 mb-8">
+            <div className="bg-white rounded-2xl border border-slate-200 p-4">
+              <p className="text-[11px] font-semibold text-slate-500 uppercase mb-1">
+                Elementary students
+              </p>
+              <p className="text-xl font-bold text-slate-900 mb-1">
+                Accelerated reading growth
+              </p>
+              <p className="text-xs text-slate-700">
+                High-dosage, 1:1 tutoring is one of the most effective ways to
+                close reading gaps, especially when embedded in the school day.
+              </p>
+            </div>
+            <div className="bg-white rounded-2xl border border-slate-200 p-4">
+              <p className="text-[11px] font-semibold text-slate-500 uppercase mb-1">
+                Teen tutors
+              </p>
+              <p className="text-xl font-bold text-slate-900 mb-1">
+                Paid, purpose-driven work
+              </p>
+              <p className="text-xs text-slate-700">
+                Tutors gain professional skills, references, and savings while
+                serving younger students in their own neighborhoods.
+              </p>
+            </div>
+            <div className="bg-white rounded-2xl border border-slate-200 p-4">
+              <p className="text-[11px] font-semibold text-slate-500 uppercase mb-1">
+                Communities
+              </p>
+              <p className="text-xl font-bold text-slate-900 mb-1">
+                Multi-generational outcomes
+              </p>
+              <p className="text-xs text-slate-700">
+                Increased literacy, youth employment, and community pride build
+                long-term educational and economic resilience.
+              </p>
+            </div>
+          </div>
+          <div className="bg-slate-900 rounded-3xl px-5 py-6 text-slate-100 text-xs sm:text-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div className="max-w-xl">
+              <p className="font-semibold mb-1">Ready for research and reporting</p>
+              <p>
+                READ USA partners with districts, universities, and funders to
+                design evaluations, share stories, and build the case for
+                scaling effective literacy and workforce interventions.
+              </p>
+            </div>
+            <a
+              href="#contact"
+              className="inline-flex items-center justify-center rounded-full bg-emerald-500 px-5 py-2 text-sm font-semibold text-white hover:bg-emerald-400"
+            >
+              Request an impact brief
+            </a>
+          </div>
+        </section>
+
+        {/* How it works */}
+        <section id="how-it-works" className="bg-slate-900 text-slate-100">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 lg:py-20">
+            <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-8">
+              <div>
+                <h2 className="text-2xl sm:text-3xl font-bold tracking-tight mb-2">
+                  How it works in your community
+                </h2>
+                <p className="text-sm sm:text-base text-slate-200">
+                  A clear, four-phase process to launch and grow READ USA in
+                  districts, cities, and statewide initiatives.
+                </p>
+              </div>
+            </div>
+            <ol className="grid md:grid-cols-4 gap-4 text-xs sm:text-sm">
+              <li className="bg-slate-800 rounded-2xl border border-slate-700 p-4">
+                <p className="text-[11px] font-semibold text-emerald-300 uppercase mb-1">
+                  Phase 1
+                </p>
+                <p className="font-semibold mb-1">Readiness &amp; planning</p>
+                <p className="text-slate-200">
+                  Stakeholder alignment, school selection, and a tailored
+                  implementation plan for your context.
+                </p>
+              </li>
+              <li className="bg-slate-800 rounded-2xl border border-slate-700 p-4">
+                <p className="text-[11px] font-semibold text-emerald-300 uppercase mb-1">
+                  Phase 2
+                </p>
+                <p className="font-semibold mb-1">Tutor recruitment &amp; training</p>
+                <p className="text-slate-200">
+                  Recruit, screen, and train teen tutors using READ USA’s
+                  curriculum, modules, and coaching.
+                </p>
+              </li>
+              <li className="bg-slate-800 rounded-2xl border border-slate-700 p-4">
+                <p className="text-[11px] font-semibold text-emerald-300 uppercase mb-1">
+                  Phase 3
+                </p>
+                <p className="font-semibold mb-1">Program launch</p>
+                <p className="text-slate-200">
+                  Begin 1:1 tutoring during the school day, supported by READ
+                  USA staff, resources, and tools.
+                </p>
+              </li>
+              <li className="bg-slate-800 rounded-2xl border border-slate-700 p-4">
+                <p className="text-[11px] font-semibold text-emerald-300 uppercase mb-1">
+                  Phase 4
+                </p>
+                <p className="font-semibold mb-1">Evaluation &amp; growth</p>
+                <p className="text-slate-200">
+                  Review impact data, celebrate wins, and build a roadmap to
+                  expand and sustain the model.
+                </p>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        {/* For partners */}
+        <section
+          id="partners"
+          className="max-w-6xl mx-auto px-4 sm:px-6 py-12 lg:py-20"
+        >
+          <div className="grid lg:grid-cols-[1.2fr,1fr] gap-10 items-start">
+            <div>
+              <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 mb-3">
+                Built for districts, cities, and funders
+              </h2>
+              <p className="text-sm sm:text-base text-slate-700 mb-5">
+                Whether you are a school district leader, a city or county
+                agency, a statewide initiative, or a philanthropic partner, READ
+                USA can be configured as a single program or a full ecosystem.
+              </p>
+              <div className="grid sm:grid-cols-2 gap-4 text-xs sm:text-sm mb-6">
+                <div className="bg-white rounded-2xl border border-slate-200 p-4">
+                  <h3 className="font-semibold mb-1 text-slate-900">
+                    District &amp; school packages
+                  </h3>
+                  <ul className="space-y-1.5 list-disc list-inside text-slate-700">
+                    <li>Tutoring-only or full ecosystem options</li>
+                    <li>Turnkey implementation support</li>
+                    <li>Professional learning for school staff</li>
+                  </ul>
+                </div>
+                <div className="bg-white rounded-2xl border border-slate-200 p-4">
+                  <h3 className="font-semibold mb-1 text-slate-900">
+                    Philanthropy &amp; CSR partners
+                  </h3>
+                  <ul className="space-y-1.5 list-disc list-inside text-slate-700">
+                    <li>Book fair sponsorships</li>
+                    <li>Teen tutor stipends and training</li>
+                    <li>Research, innovation, and scaling funds</li>
+                  </ul>
+                </div>
+              </div>
+              <p className="text-xs sm:text-sm text-slate-700 mb-4">
+                Funding models can combine district contracts, literacy and
+                workforce grants, local government support, and corporate
+                sponsorships to create a sustainable, braided approach.
+              </p>
+              <a
+                href="#contact"
+                className="inline-flex items-center justify-center rounded-full bg-emerald-500 px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-emerald-600"
+              >
+                Talk with our partnerships team
+              </a>
+            </div>
+            <aside className="bg-slate-900 text-slate-100 rounded-3xl p-5 text-xs sm:text-sm">
+              <p className="text-[11px] font-semibold text-emerald-300 uppercase mb-2">
+                Sample partnership pathways
+              </p>
+              <ul className="space-y-2.5">
+                <li>
+                  <span className="font-semibold">Start with book fairs.</span>{" "}
+                  Launch free book fairs in a subset of schools while planning a
+                  tutoring pilot.
+                </li>
+                <li>
+                  <span className="font-semibold">Pilot the full model.</span>{" "}
+                  Implement tutoring and workforce development in a cluster of
+                  schools with aligned funding.
+                </li>
+                <li>
+                  <span className="font-semibold">
+                    Scale city- or district-wide.
+                  </span>{" "}
+                  Use early results and stories to expand across schools and
+                  invest in long-term infrastructure.
+                </li>
+              </ul>
+            </aside>
+          </div>
+        </section>
+
+        {/* Contact / CTA */}
+        <section id="contact" className="bg-slate-900 text-slate-100">
+          <div className="max-w-3xl mx-auto px-4 sm:px-6 py-12 lg:py-16 text-center">
+            <h2 className="text-2xl sm:text-3xl font-bold tracking-tight mb-3">
+              Bring READ USA to your community
+            </h2>
+            <p className="text-sm sm:text-base text-slate-200 mb-6">
+              Share a few details about your district, city, or organization,
+              and we&apos;ll follow up with a tailored overview, sample
+              implementation plan, and partnership options.
+            </p>
+            <form
+              onSubmit={handleSubmit}
+              className="bg-slate-800 rounded-3xl border border-slate-700 p-5 grid gap-4 text-left text-xs sm:text-sm"
+            >
+              <div className="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label className="block mb-1 font-medium" htmlFor="name">
+                    Name
+                  </label>
+                  <input
+                    id="name"
+                    type="text"
+                    className="w-full rounded-xl border border-slate-600 bg-slate-900 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-emerald-400"
+                    placeholder="Your name"
+                  />
+                </div>
+                <div>
+                  <label className="block mb-1 font-medium" htmlFor="org">
+                    Organization
+                  </label>
+                  <input
+                    id="org"
+                    type="text"
+                    className="w-full rounded-xl border border-slate-600 bg-slate-900 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-emerald-400"
+                    placeholder="District, city, foundation, etc."
+                  />
+                </div>
+              </div>
+              <div className="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label className="block mb-1 font-medium" htmlFor="email">
+                    Email
+                  </label>
+                  <input
+                    id="email"
+                    type="email"
+                    className="w-full rounded-xl border border-slate-600 bg-slate-900 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-emerald-400"
+                    placeholder="you@example.org"
+                  />
+                </div>
+                <div>
+                  <label className="block mb-1 font-medium" htmlFor="role">
+                    Role
+                  </label>
+                  <input
+                    id="role"
+                    type="text"
+                    className="w-full rounded-xl border border-slate-600 bg-slate-900 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-emerald-400"
+                    placeholder="Superintendent, program officer, etc."
+                  />
+                </div>
+              </div>
+              <div>
+                <label className="block mb-1 font-medium" htmlFor="interest">
+                  What are you most interested in?
+                </label>
+                <select
+                  id="interest"
+                  className="w-full rounded-xl border border-slate-600 bg-slate-900 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-emerald-400"
+                >
+                  <option>Full tutoring + workforce model</option>
+                  <option>Book fairs only (for now)</option>
+                  <option>Pilot in a subset of schools</option>
+                  <option>City- or county-wide strategy</option>
+                  <option>Philanthropic / CSR partnership</option>
+                </select>
+              </div>
+              <div>
+                <label className="block mb-1 font-medium" htmlFor="message">
+                  Anything else you&apos;d like us to know?
+                </label>
+                <textarea
+                  id="message"
+                  rows={3}
+                  className="w-full rounded-xl border border-slate-600 bg-slate-900 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-emerald-400"
+                  placeholder="Student population, current literacy initiatives, timeline, etc."
+                />
+              </div>
+              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mt-2">
+                <button
+                  type="submit"
+                  className="inline-flex items-center justify-center rounded-full bg-emerald-500 px-6 py-2.5 text-sm font-semibold text-white hover:bg-emerald-400"
+                >
+                  Request a partnership conversation
+                </button>
+                <p className="text-[11px] text-slate-400">
+                  We typically respond within a few business days with next
+                  steps and potential dates.
+                </p>
+              </div>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer className="border-t border-slate-200 bg-white">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-slate-500">
+          <p>© {year} READ USA. All rights reserved.</p>
+          <div className="flex gap-4">
+            <a href="#top" className="hover:text-emerald-600">
+              Back to top
+            </a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+}
